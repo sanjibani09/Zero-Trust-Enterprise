@@ -1,0 +1,28 @@
+version: "3.8"
+
+services:
+  zero-trust-app:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.app
+    container_name: zero_trust_app
+    networks:
+      - app-network
+      - db-network
+    depends_on:
+      - secure-db
+    tty: true
+
+  secure-db:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.db
+    container_name: secure_db
+    networks:
+      - db-network
+
+networks:
+  app-network:
+    driver: bridge
+  db-network:
+    driver: bridge

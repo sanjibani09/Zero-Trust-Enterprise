@@ -1,0 +1,111 @@
+# ==========================
+# 🐍 Python / Flask Projects
+# ==========================
+
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+pip-wheel-metadata/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# MyPy, Pylint, Pyre type checker
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# ==========================
+# 🐋 Docker-related
+# ==========================
+# Docker volumes & intermediate build files
+**/docker/*.log
+**/docker/tmp/
+**/docker/data/
+**/docker/__pycache__/
+**/docker/.env
+
+# Exclude build context cache
+.dockerignore
+
+# ==========================
+# 🔒 Certificates & Sensitive Files
+# ==========================
+certs/server.key
+certs/server.crt
+*.pem
+
+# ==========================
+# 🧱 VS Code & IDE settings
+# ==========================
+.vscode/
+.idea/
+*.code-workspace
+
+# ==========================
+# 🗂️ OS-specific junk files
+# ==========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================
+# 🔧 Other
+# ==========================
+# SQLite or temp databases (if created)
+*.db
+*.sqlite3
+
+# Log folders (if any created during run)
+logs/
+log/
